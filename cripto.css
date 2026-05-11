@@ -1,0 +1,551 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.collapse ul li a {
+    color: #fff;
+}
+
+.collapse ul li a:hover {
+    color: #bd24df;
+    border-bottom: #bd24df solid transparent;
+}
+
+.signbtn {
+    margin-left: 5rem;
+}
+
+.btnsign {
+    width: 130px;
+    height: 40px;
+    color: #fff;
+    border-radius: 10px;
+    border: none;
+    background: linear-gradient(to left, #2d6ade, #bd24df);
+}
+
+.btnsign:hover {
+    background: linear-gradient(to right, #2d6ade, #bd24df);
+}
+
+.download button {
+    width: 150px;
+    height: 40px;
+    border-radius: 10px;
+    margin-left: 2rem;
+    border: none;
+    color: #fff;
+    background-color: #bd24df;
+}
+
+.download button:hover {
+    background-color: rgba(174, 0, 255, 0.5);
+}
+
+.download button p {
+    margin-top: 0.4rem;
+}
+
+.section h1 {
+    color: #fff;
+    font-size: 4rem;
+    font-weight: 900;
+}
+
+.section p {
+    color: #fff;
+    font-size: 1.2rem;
+}
+
+.workgshw {
+    display: flex;
+    align-items: center;
+}
+
+.workgs button {
+    width: 200px;
+    height: 60px;
+    background: linear-gradient(to left, #2d6ade, #bd24df);
+    border-radius: 10px;
+    border: none;
+}
+
+.workgs button:hover {
+    background: linear-gradient(to right, #2d6ade, #bd24df);
+}
+
+.workgs button {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.3rem;
+    text-align: center;
+    margin-top: 0.5rem;
+    font-family: sans-serif;
+    font-weight: bold;
+}
+
+.workhw a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.btn3 {
+    display: flex;
+    margin-left: 1.4rem;
+    align-items: center;
+}
+
+.btn3 p {
+    margin: 0 0 0 0.5rem;
+}
+
+.btn3 p:hover {
+    color: #bd24df;
+}
+
+.section img {
+    width: 100%;
+    height: 100%;
+}
+
+.section {
+    width: 600px;
+    height: auto;
+}
+
+.howworkpara {
+    color: #fff;
+    text-align: center;
+}
+
+.howworkpara p {
+    color: #b4c7ed;
+}
+
+.crac {
+    width: 380px;
+    height: 300px;
+    margin-top: 3.5rem;
+    background-color: #091f5b;
+    border-radius: 16px;
+    color: #fff;
+    position: relative;
+}
+
+.cir1 {
+    width: 110px;
+    height: 110px;
+    background: linear-gradient(to left, #2d6ade, #bd24df);
+    border-radius: 50%;
+    text-align: center;
+    position: absolute;
+    left: 130px;
+    bottom: 250px;
+}
+
+.cir1 img {
+    margin-top: 1.9rem;
+}
+
+.addf {
+    width: 380px;
+    height: 300px;
+    margin-top: 3.5rem;
+    background-color: #091f5b;
+    border-radius: 16px;
+    color: #fff;
+    position: relative;
+}
+
+.cir2 {
+    width: 110px;
+    height: 110px;
+    background: linear-gradient(to left, #2d6ade, #bd24df);
+    border-radius: 50%;
+    text-align: center;
+    position: absolute;
+    left: 130px;
+    bottom: 250px;
+}
+
+.cir2 img {
+    margin-top: 1.9rem;
+}
+
+.bsec {
+    width: 380px;
+    height: 300px;
+    margin-top: 3.5rem;
+    background-color: #091f5b;
+    border-radius: 16px;
+    color: #fff;
+    position: relative;
+}
+
+.cir3 {
+    width: 110px;
+    height: 110px;
+    background: linear-gradient(to left, #2d6ade, #bd24df);
+    border-radius: 50%;
+    text-align: center;
+    position: absolute;
+    left: 130px;
+    bottom: 250px;
+}
+
+.cir3 img {
+    margin-top: 1.9rem;
+}
+
+.martls {
+    width: 1240px;
+    color: #fff;
+    background-color: #132259;
+    border-radius: 1.5rem;
+    padding: 2rem;
+}
+
+.table thead {
+    background-color: #011043;
+    padding: 1rem 0;
+}
+
+.table thead tr th {
+    padding: 1rem 0;
+}
+
+.table {
+    color: #fff;
+    margin-top: 2rem;
+    border: 2px solid #011043;
+    border-radius: 3px;
+}
+
+.table tbody tr td p {
+    margin-top: 1.6rem;
+}
+
+.tablebimg img {
+    width: 100%;
+}
+
+.feature {
+    width: 50%;
+    margin: auto;
+    text-align: center;
+}
+
+.feature h2 {
+    color: #bd24df;
+}
+
+.feature h1 {
+    color: #fff;
+}
+
+.feature p {
+    color: #b4c7ed;
+}
+
+.secst {
+    color: #fff;
+    width: 400px;
+    height: 250px;
+    background-color: #0c1b44;
+    border-radius: 12px;
+}
+
+.secst h5 {
+    margin: 1rem 0;
+}
+
+.secst p {
+    color: rgb(140, 157, 192);
+}
+
+.circ1 {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    text-align: center;
+    background: linear-gradient(to left, #2d6ade, #bd24df);
+}
+
+.circ1 img {
+    margin-top: 1.3rem;
+}
+
+.frtus {
+    color: #fff;
+    width: 400px;
+    height: 250px;
+    background-color: #0c1b44;
+    border-radius: 12px;
+}
+
+.frtus h5 {
+    margin: 1rem 0;
+}
+
+.frtus p {
+    color: rgb(140, 157, 192);
+}
+
+.circ2 {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    text-align: center;
+    background: linear-gradient(to left, #2d6ade, #bd24df);
+}
+
+.circ2 img {
+    margin-top: 1.3rem;
+}
+
+.rtdprda {
+    color: #fff;
+    width: 400px;
+    height: 250px;
+    background-color: #0c1b44;
+    border-radius: 12px;
+}
+
+.rtdprda h5 {
+    margin: 1rem 0;
+}
+
+.rtdprda p {
+    color: rgb(140, 157, 192);
+}
+
+.circ3 {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    text-align: center;
+    background: linear-gradient(to left, #2d6ade, #bd24df);
+}
+
+.circ3 img {
+    margin-top: 1.3rem;
+}
+
+.background {
+    background-color: #2a0647;
+    margin: 3.5rem 0;
+}
+
+.texts {
+    width: 50%;
+    color: #fff;
+    text-align: center;
+    margin: auto;
+    padding: 2.5rem 0;
+}
+
+.texts h1 {
+    font-size: 3rem;
+}
+
+.texts p {
+    font-size: 1.1rem;
+    color: #aac1ed;
+    margin: 2rem 0;
+}
+
+.butn2 button {
+    width: 244px;
+    height: 60px;
+    color: white;
+    background: linear-gradient(to left, #bd24df, #2d6ade);
+    font-weight: 700;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+}
+
+.butn2 button:hover {
+    background: linear-gradient(to right, #bd24df, #2d6ade);
+}
+
+.image img {
+    width: 100%;
+    height: 100%;
+}
+
+.image {
+    width: 650px;
+    height: auto;
+}
+
+.txts {
+    align-items: center;
+}
+
+.txts h1 {
+    color: #fff;
+    font-size: 54px;
+    /* font-weight: 800; */
+}
+
+.txts p {
+    color: #8a9bca;
+    font-size: 18px;
+}
+
+.fdrasqs {
+    padding-top: 2rem;
+    background: linear-gradient(#081845, rgb(39, 38, 99));
+}
+
+.faq {
+    width: 45%;
+    margin: auto;
+}
+
+.faqimg .row {
+    align-items: center;
+}
+
+.faq h1 {
+    color: #fff;
+}
+
+.faq p {
+    color: #8a9bca;
+}
+
+.accordion-item button {
+    color: #fff;
+    width: 100%;
+    background-color: #081845;
+    border-radius: 10px;
+}
+
+.faqimg {
+    align-items: center;
+    margin-bottom: 3rem;
+}
+
+.imgs {
+    width: 590px;
+    height: 360px;
+    overflow: hidden;
+}
+
+.imgs img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: left;
+}
+
+.gituc h1 {
+    color: #fff;
+    font-size: 52px;
+    margin: 2rem 0;
+}
+
+.border {
+    border-radius: 10px;
+}
+
+.border form {
+    padding: 1.5rem;
+}
+
+form {
+    color: #b4c7ed;
+}
+
+.fname {
+    margin: 1rem 0;
+}
+
+.lname {
+    margin: 1rem 0;
+}
+
+.email {
+    margin: 1rem 0;
+}
+
+.num {
+    margin: 1rem 0;
+}
+
+.massage {
+    margin: 1rem 0 2rem 0;
+}
+
+.btton {
+    width: 110px;
+    height: 50px;
+    border-radius: 40px;
+    border: none;
+    color: rgb(106, 114, 130);
+    background-color: oklch(87.2% .01 258.338);
+}
+
+.footer {
+    color: #fff;
+    margin-top: 2.5rem;
+}
+
+.tesxt {
+    color: rgb(106, 114, 130);
+}
+
+.usefli {
+    float: right;
+    margin-right: 2rem;
+}
+
+.usefli ul li a {
+    color: #b4c7ed;
+    text-decoration: none;
+}
+
+
+.usefli ul li a:hover {
+    color: rgb(173, 70, 255);
+}
+
+.usefli ul li {
+    list-style: none;
+}
+
+.contact ul li a {
+    color: #c5d5f4;
+    text-decoration: none;
+}
+
+
+.contact ul li a:hover {
+    color: rgb(173, 70, 255);
+}
+
+.contact ul li {
+    color: #c5d5f4;
+    list-style: none;
+}
+
+.contact ul li img {
+    color: #b4c7ed;
+}
+
+.allri {
+    color: #c5d5f4;
+}
+
+.allri p a {
+    color: #c5d5f4;
+    text-decoration: none;
+}
+
+.allri p a:hover {
+    color: #bd24df;
+}
